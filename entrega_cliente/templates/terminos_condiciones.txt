@@ -1,0 +1,61 @@
+TÉRMINOS Y CONDICIONES DE VENTA
+================================
+
+FAMAQ Soluciones Agrícolas SpA
+RUT: 76.XXX.XXX-X
+
+1. VALIDEZ DE LA COTIZACIÓN
+---------------------------
+Esta cotización tiene una validez de {validez_dias} días calendario a partir
+de la fecha de emisión. Transcurrido este plazo, los precios y condiciones
+podrán ser modificados sin previo aviso.
+
+2. PRECIOS
+----------
+- Todos los precios están expresados en {moneda} ({simbolo_moneda}).
+- Los precios no incluyen IVA, el cual será agregado al momento de facturar.
+- Los precios pueden variar sin previo aviso debido a fluctuaciones en el
+  tipo de cambio o condiciones del mercado.
+
+3. FORMA DE PAGO
+----------------
+- Contado: Pago total al momento de confirmar el pedido.
+- Crédito: Según las condiciones aprobadas previamente para el cliente.
+- Transferencia electrónica a cuenta corriente de la empresa.
+- Cheque al día, documentado con anterioridad a la entrega.
+
+4. ENTREGA
+----------
+- Los plazos de entrega serán confirmados al momento de la orden de compra.
+- Los plazos son estimados y pueden variar según disponibilidad de stock.
+- El flete no está incluido salvo indicación expresa en la cotización.
+- La entrega se realizará en la dirección acordada con el cliente.
+
+5. GARANTÍA
+-----------
+- Todos los productos cuentan con garantía del fabricante.
+- La garantía cubre defectos de fabricación, no mal uso.
+- El plazo de garantía varía según el tipo de producto.
+- Para hacer efectiva la garantía debe presentar factura de compra.
+
+6. DEVOLUCIONES
+---------------
+- Productos sin uso pueden devolverse dentro de los 7 días siguientes.
+- No se aceptan devoluciones de productos especiales o a pedido.
+- La devolución está sujeta a verificación del estado del producto.
+
+7. RESERVA DE DOMINIO
+---------------------
+Los productos vendidos a crédito permanecen en propiedad de
+FAMAQ Soluciones Agrícolas SpA hasta el pago total de la deuda.
+
+8. ACEPTACIÓN
+-------------
+La confirmación del pedido implica la aceptación de estos términos
+y condiciones.
+
+---
+
+Para consultas: {email_ventas} | {telefono}
+
+[Estos términos pueden ser personalizados según las necesidades de su empresa]

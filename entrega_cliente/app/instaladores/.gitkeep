@@ -1,0 +1,9 @@
+# Esta carpeta contendrá los instaladores de la aplicación
+#
+# Archivos esperados:
+# - CotizacionesFAMAQ_Setup.exe (Windows)
+# - CotizacionesFAMAQ.dmg (Mac)
+# - CotizacionesFAMAQ.AppImage (Linux)
+#
+# Los instaladores se generan desde el código fuente Flutter
+# y se colocan aquí antes de entregar al cliente.

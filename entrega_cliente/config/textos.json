@@ -1,0 +1,163 @@
+{
+  "app": {
+    "nombre": "Sistema de Cotizaciones FAMAQ",
+    "titulo_corto": "FAMAQ",
+    "slogan": "Soluciones agrícolas de confianza",
+    "version": "1.0"
+  },
+
+  "pantallas": {
+    "inicio": {
+      "bienvenida": "Bienvenido al Sistema de Cotizaciones",
+      "descripcion": "Gestione sus cotizaciones de forma rápida y eficiente"
+    },
+    "login": {
+      "titulo": "Iniciar Sesión",
+      "usuario": "Usuario",
+      "contraseña": "Contraseña",
+      "boton_ingresar": "Ingresar",
+      "olvido_contraseña": "¿Olvidó su contraseña?"
+    },
+    "clientes": {
+      "titulo": "Clientes",
+      "nuevo": "Nuevo Cliente",
+      "buscar": "Buscar cliente...",
+      "sin_resultados": "No se encontraron clientes"
+    },
+    "cotizaciones": {
+      "titulo": "Cotizaciones",
+      "nueva": "Nueva Cotización",
+      "buscar": "Buscar cotización...",
+      "sin_resultados": "No se encontraron cotizaciones"
+    },
+    "productos": {
+      "titulo": "Catálogo de Productos",
+      "buscar": "Buscar producto...",
+      "agregar": "Agregar Producto"
+    }
+  },
+
+  "formularios": {
+    "cliente": {
+      "nombre": "Nombre / Razón Social",
+      "rut": "RUT",
+      "telefono": "Teléfono",
+      "email": "Correo Electrónico",
+      "direccion": "Dirección",
+      "ciudad": "Ciudad",
+      "tipo": "Tipo de Cliente",
+      "condicion_pago": "Condición de Pago"
+    },
+    "cotizacion": {
+      "cliente": "Cliente",
+      "fecha": "Fecha",
+      "validez": "Válida hasta",
+      "vendedor": "Vendedor",
+      "notas": "Notas",
+      "condiciones": "Condiciones especiales"
+    }
+  },
+
+  "botones": {
+    "guardar": "Guardar",
+    "cancelar": "Cancelar",
+    "eliminar": "Eliminar",
+    "editar": "Editar",
+    "buscar": "Buscar",
+    "agregar": "Agregar",
+    "enviar": "Enviar",
+    "generar_pdf": "Generar PDF",
+    "duplicar": "Duplicar",
+    "imprimir": "Imprimir",
+    "exportar": "Exportar",
+    "importar": "Importar"
+  },
+
+  "mensajes": {
+    "exito": {
+      "guardar": "Guardado correctamente",
+      "eliminar": "Eliminado correctamente",
+      "enviar": "Enviado correctamente",
+      "importar": "Importación completada"
+    },
+    "error": {
+      "guardar": "Error al guardar",
+      "eliminar": "Error al eliminar",
+      "enviar": "Error al enviar",
+      "conexion": "Error de conexión",
+      "validacion": "Por favor complete todos los campos obligatorios"
+    },
+    "confirmacion": {
+      "eliminar": "¿Está seguro de eliminar este elemento?",
+      "salir": "Tiene cambios sin guardar. ¿Desea salir?",
+      "enviar": "¿Desea enviar esta cotización al cliente?"
+    }
+  },
+
+  "pdf": {
+    "titulo_documento": "COTIZACIÓN",
+    "subtitulo": "Propuesta Comercial",
+    "numero": "N°",
+    "fecha_emision": "Fecha de emisión",
+    "fecha_validez": "Válida hasta",
+    "cliente": "Cliente",
+    "direccion": "Dirección",
+    "telefono": "Teléfono",
+    "vendedor": "Vendedor",
+    "tabla": {
+      "item": "Item",
+      "codigo": "Código",
+      "descripcion": "Descripción",
+      "cantidad": "Cant.",
+      "precio_unitario": "P. Unitario",
+      "descuento": "Dto.",
+      "subtotal": "Subtotal"
+    },
+    "totales": {
+      "subtotal": "Subtotal",
+      "descuento": "Descuento",
+      "neto": "Neto",
+      "iva": "IVA (19%)",
+      "total": "TOTAL"
+    },
+    "pie_pagina": {
+      "agradecimiento": "Gracias por su preferencia",
+      "contacto": "Para consultas contacte a",
+      "terminos": "Ver términos y condiciones adjuntos"
+    }
+  },
+
+  "email": {
+    "asunto_cotizacion": "Cotización #{numero} - {empresa}",
+    "saludo": "Estimado/a {nombre_cliente},",
+    "cuerpo": "Adjunto encontrará la cotización solicitada para su revisión.",
+    "cierre": "Quedamos atentos a sus comentarios.",
+    "despedida": "Saludos cordiales,",
+    "firma": "{nombre_vendedor}\n{empresa}\n{telefono}"
+  },
+
+  "estados_cotizacion": {
+    "borrador": "Borrador",
+    "enviada": "Enviada",
+    "aceptada": "Aceptada",
+    "rechazada": "Rechazada",
+    "vencida": "Vencida"
+  },
+
+  "tipos_cliente": {
+    "agricultor": "Agricultor",
+    "distribuidor": "Distribuidor",
+    "cooperativa": "Cooperativa",
+    "empresa": "Empresa",
+    "particular": "Particular",
+    "otro": "Otro"
+  },
+
+  "condiciones_pago": {
+    "contado": "Contado",
+    "30_dias": "30 días",
+    "60_dias": "60 días",
+    "90_dias": "90 días",
+    "credito": "Crédito"
+  }
+}

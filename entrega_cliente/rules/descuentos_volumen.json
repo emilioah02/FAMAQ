@@ -1,0 +1,61 @@
+{
+  "_comentario": "Descuentos automáticos basados en cantidad comprada",
+  "fecha_actualizacion": "2024-01-15",
+  "activo": true,
+
+  "reglas_generales": [
+    {
+      "nombre": "Descuento por volumen nivel 1",
+      "cantidad_minima": 10,
+      "cantidad_maxima": 49,
+      "descuento_porcentaje": 5,
+      "aplica_a": "todos"
+    },
+    {
+      "nombre": "Descuento por volumen nivel 2",
+      "cantidad_minima": 50,
+      "cantidad_maxima": 99,
+      "descuento_porcentaje": 10,
+      "aplica_a": "todos"
+    },
+    {
+      "nombre": "Descuento por volumen nivel 3",
+      "cantidad_minima": 100,
+      "cantidad_maxima": null,
+      "descuento_porcentaje": 15,
+      "aplica_a": "todos"
+    }
+  ],
+
+  "reglas_por_categoria": [
+    {
+      "categoria": "insumos",
+      "nombre": "Descuento insumos mayorista",
+      "cantidad_minima": 20,
+      "cantidad_maxima": null,
+      "descuento_porcentaje": 12,
+      "prioridad_sobre_general": true
+    },
+    {
+      "categoria": "riego",
+      "nombre": "Descuento riego por proyecto",
+      "cantidad_minima": 10,
+      "cantidad_maxima": null,
+      "descuento_porcentaje": 8,
+      "prioridad_sobre_general": false
+    }
+  ],
+
+  "exclusiones": {
+    "categorias_excluidas": [],
+    "productos_excluidos": [],
+    "comentario": "Agregue aquí productos o categorías que no aplican descuento por volumen"
+  },
+
+  "configuracion": {
+    "acumulable_con_promociones": false,
+    "acumulable_con_descuento_cliente": true,
+    "mostrar_ahorro_en_cotizacion": true,
+    "redondeo": "abajo"
+  }
+}

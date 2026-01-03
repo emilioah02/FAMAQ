@@ -1,0 +1,11 @@
+# Flujos de n8n
+#
+# Coloque aquí los archivos JSON de flujos exportados de n8n:
+# - enviar_cotizacion_email.json
+# - generar_pdf.json
+# - backup_automatico.json
+#
+# Para importar en n8n:
+# 1. Abra http://localhost:5678
+# 2. Vaya a Settings > Import Workflow
+# 3. Seleccione el archivo JSON

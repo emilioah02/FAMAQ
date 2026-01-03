@@ -1,0 +1,12 @@
+# Carpeta de respaldos
+#
+# Use esta carpeta para guardar backups del sistema.
+# Estructura recomendada:
+#
+# backups/
+#   └── 2024-01-15_20-30/
+#       ├── data/
+#       ├── config/
+#       └── rules/
+#
+# Ejecute install/windows/backup_diario.bat para backup automático.

@@ -1,0 +1,64 @@
+{
+  "nombre_tema": "FAMAQ Default",
+
+  "colores": {
+    "primario": "#1E88E5",
+    "primario_claro": "#64B5F6",
+    "primario_oscuro": "#1565C0",
+
+    "secundario": "#43A047",
+    "secundario_claro": "#81C784",
+    "secundario_oscuro": "#2E7D32",
+
+    "fondo": "#FFFFFF",
+    "fondo_secundario": "#F5F5F5",
+    "superficie": "#FFFFFF",
+
+    "texto_primario": "#212121",
+    "texto_secundario": "#757575",
+    "texto_invertido": "#FFFFFF",
+
+    "exito": "#4CAF50",
+    "advertencia": "#FF9800",
+    "error": "#F44336",
+    "informacion": "#2196F3",
+
+    "borde": "#E0E0E0",
+    "sombra": "rgba(0, 0, 0, 0.1)"
+  },
+
+  "modo_oscuro": {
+    "fondo": "#121212",
+    "fondo_secundario": "#1E1E1E",
+    "superficie": "#2D2D2D",
+
+    "texto_primario": "#FFFFFF",
+    "texto_secundario": "#B0B0B0",
+
+    "borde": "#424242",
+    "sombra": "rgba(0, 0, 0, 0.3)"
+  },
+
+  "tipografia": {
+    "familia_principal": "Roboto, sans-serif",
+    "familia_titulos": "Roboto, sans-serif",
+    "tamaño_base": 14,
+    "tamaño_titulo": 24,
+    "tamaño_subtitulo": 18,
+    "tamaño_pequeño": 12
+  },
+
+  "espaciado": {
+    "pequeño": 8,
+    "mediano": 16,
+    "grande": 24,
+    "extra_grande": 32
+  },
+
+  "bordes": {
+    "radio_pequeño": 4,
+    "radio_mediano": 8,
+    "radio_grande": 12,
+    "radio_circular": 50
+  }
+}

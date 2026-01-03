@@ -1,0 +1,613 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0",
+    "lastUpdated": "2025-01-15T00:00:00Z",
+    "updatedBy": "sistema",
+    "description": "Motor de promociones FAMAQ - Reglas por segmento y temporada para implementos agrícolas"
+  },
+  "promotions": [
+    {
+      "id": "PROMO_NUEVO_001",
+      "name": "Bienvenida Cliente Nuevo",
+      "description": "Descuento de bienvenida para primeras compras, incentiva conversión de prospectos",
+      "active": true,
+      "priority": 80,
+      "stackable": false,
+      "stackGroup": "DESC_BIENVENIDA",
+      "conditions": {
+        "segments": ["NUEVO"],
+        "minSubtotal": 50000
+      },
+      "benefits": {
+        "percentOff": 5,
+        "messageTemplate": "¡Bienvenido a FAMAQ! Como cliente nuevo, recibe un 5% de descuento en tu primera compra."
+      },
+      "limits": {
+        "maxDiscountAmount": 25000,
+        "maxDiscountPercent": 5
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento bienvenida {percent}% para cliente {segment} - Primera compra con subtotal ${subtotal}",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_NUEVO_002",
+      "name": "Demo Gratuita Cliente Nuevo",
+      "description": "Demostración en campo sin costo para nuevos clientes con compras significativas",
+      "active": true,
+      "priority": 75,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "segments": ["NUEVO"],
+        "minSubtotal": 150000,
+        "categoriesInclude": ["sembradoras", "cosechadoras", "tractores"]
+      },
+      "benefits": {
+        "freeServices": [
+          {
+            "service": "demostracion_campo",
+            "description": "Demostración gratuita del equipo en su campo (hasta 4 horas)",
+            "estimatedValue": 15000,
+            "conditions": "Coordinar con al menos 5 días de anticipación"
+          }
+        ],
+        "messageTemplate": "Incluye demostración gratuita en campo para que conozca el equipo en operación."
+      },
+      "limits": {},
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Demostración gratuita para cliente {segment} por compra de {categoriesCount} categoría(s) de maquinaria mayor",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_RECURRENTE_001",
+      "name": "Lealtad Recurrente 3%",
+      "description": "Descuento base por lealtad para clientes con historial de compras",
+      "active": true,
+      "priority": 70,
+      "stackable": true,
+      "stackGroup": "DESC_LEALTAD",
+      "conditions": {
+        "segments": ["RECURRENTE"],
+        "minSubtotal": 30000
+      },
+      "benefits": {
+        "percentOff": 3,
+        "messageTemplate": "Gracias por su preferencia. Descuento del 3% por ser cliente frecuente."
+      },
+      "limits": {
+        "maxDiscountAmount": 50000,
+        "maxDiscountPercent": 3
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento lealtad {percent}% para cliente {segment} con subtotal ${subtotal}",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_RECURRENTE_002",
+      "name": "Envío Gratis Recurrente",
+      "description": "Envío sin costo para clientes recurrentes con compras medianas",
+      "active": true,
+      "priority": 65,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "segments": ["RECURRENTE"],
+        "minSubtotal": 80000,
+        "categoriesExclude": ["maquinaria_pesada"]
+      },
+      "benefits": {
+        "freeServices": [
+          {
+            "service": "envio_gratis",
+            "description": "Envío gratuito a su domicilio o campo (zona metropolitana y hasta 100km)",
+            "estimatedValue": 8000,
+            "conditions": "Aplica para entregas en zona de cobertura estándar"
+          }
+        ],
+        "messageTemplate": "Envío gratuito incluido por ser cliente frecuente."
+      },
+      "limits": {},
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Envío gratis para cliente {segment} - Subtotal ${subtotal} cumple mínimo y no incluye maquinaria pesada",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_MAYORISTA_001",
+      "name": "Volumen Mayorista Escalonado",
+      "description": "Descuento progresivo por volumen para mayoristas - protege margen con tope del 8%",
+      "active": true,
+      "priority": 90,
+      "stackable": false,
+      "stackGroup": "DESC_VOLUMEN",
+      "conditions": {
+        "segments": ["MAYORISTA"],
+        "minSubtotal": 200000
+      },
+      "benefits": {
+        "volumeDiscount": {
+          "tiers": [
+            { "minQty": 10, "percentOff": 4 },
+            { "minQty": 25, "percentOff": 6 },
+            { "minQty": 50, "percentOff": 8 }
+          ]
+        },
+        "messageTemplate": "Descuento por volumen aplicado según cantidad de unidades."
+      },
+      "limits": {
+        "maxDiscountPercent": 8,
+        "maxDiscountAmount": 150000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento volumen {percent}% para {segment} - {qty} unidades, subtotal ${subtotal}. Tope 8% para proteger margen.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_MAYORISTA_002",
+      "name": "Flete Mayorista",
+      "description": "Flete gratuito para pedidos mayoristas grandes",
+      "active": true,
+      "priority": 85,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "segments": ["MAYORISTA"],
+        "minSubtotal": 500000
+      },
+      "benefits": {
+        "freeServices": [
+          {
+            "service": "flete_completo",
+            "description": "Flete gratuito a cualquier destino nacional",
+            "estimatedValue": 25000,
+            "conditions": "Incluye descarga en destino accesible para camión"
+          }
+        ],
+        "messageTemplate": "Flete nacional gratuito incluido en su pedido mayorista."
+      },
+      "limits": {},
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Flete gratis para {segment} por pedido >= $500,000 (subtotal actual: ${subtotal})",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_GOBIERNO_001",
+      "name": "Gobierno - Capacitación Incluida",
+      "description": "Para sector gobierno NO se aplican descuentos monetarios (licitaciones), solo servicios de valor agregado",
+      "active": true,
+      "priority": 95,
+      "stackable": false,
+      "stackGroup": "GOBIERNO_BENEFICIOS",
+      "conditions": {
+        "segments": ["GOBIERNO"],
+        "minSubtotal": 100000
+      },
+      "benefits": {
+        "freeServices": [
+          {
+            "service": "capacitacion_operadores",
+            "description": "Capacitación para operadores (hasta 8 horas, máximo 10 personas)",
+            "estimatedValue": 20000,
+            "conditions": "Coordinar fecha dentro de los 30 días posteriores a la entrega"
+          },
+          {
+            "service": "manual_personalizado",
+            "description": "Manual de operación y mantenimiento personalizado con logos institucionales",
+            "estimatedValue": 5000,
+            "conditions": "Entregar logos en formato digital al menos 10 días antes"
+          }
+        ],
+        "messageTemplate": "Incluye capacitación para operadores y manual institucional personalizado.",
+        "internalNote": "GOBIERNO: No aplicar descuentos monetarios. Solo servicios de valor agregado para cumplir normativa de licitaciones."
+      },
+      "limits": {
+        "maxDiscountAmount": 0,
+        "maxDiscountPercent": 0
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Beneficios no monetarios para {segment}: capacitación y manual personalizado. Sin descuentos por normativa de licitaciones.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_GOBIERNO_002",
+      "name": "Gobierno - Garantía Extendida",
+      "description": "Garantía extendida para compras gubernamentales de maquinaria",
+      "active": true,
+      "priority": 93,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "segments": ["GOBIERNO"],
+        "minSubtotal": 300000,
+        "categoriesInclude": ["sembradoras", "cosechadoras", "tractores", "implementos_arrastre"]
+      },
+      "benefits": {
+        "freeServices": [
+          {
+            "service": "garantia_extendida",
+            "description": "Extensión de garantía de 1 a 2 años en maquinaria principal",
+            "estimatedValue": 35000,
+            "conditions": "Aplica siguiendo programa de mantenimiento preventivo recomendado"
+          }
+        ],
+        "messageTemplate": "Garantía extendida a 2 años incluida en maquinaria principal.",
+        "internalNote": "Garantía extendida para gobierno. Verificar que se registre para seguimiento de mantenimiento."
+      },
+      "limits": {},
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Garantía extendida para {segment} por compra de maquinaria >= $300,000",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_DISTRIBUIDOR_001",
+      "name": "Precio Distribuidor Base",
+      "description": "Descuento base para red de distribuidores - margen para reventa",
+      "active": true,
+      "priority": 92,
+      "stackable": false,
+      "stackGroup": "DESC_DISTRIBUIDOR",
+      "conditions": {
+        "segments": ["DISTRIBUIDOR"],
+        "minSubtotal": 100000,
+        "categoriesExclude": ["promocionales", "liquidacion"]
+      },
+      "benefits": {
+        "percentOff": 12,
+        "messageTemplate": "Precio especial distribuidor aplicado."
+      },
+      "limits": {
+        "maxDiscountPercent": 12,
+        "maxDiscountAmount": 200000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento distribuidor {percent}% para {segment}. Excluye productos promocionales y liquidación.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_DISTRIBUIDOR_002",
+      "name": "Bundle Distribuidor Multi-Categoría",
+      "description": "Beneficio adicional cuando distribuidor compra mix de categorías para su inventario",
+      "active": true,
+      "priority": 88,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "segments": ["DISTRIBUIDOR"],
+        "minSubtotal": 250000,
+        "minCategoriesCount": 3,
+        "categoriesExclude": ["promocionales", "liquidacion"]
+      },
+      "benefits": {
+        "percentOff": 2,
+        "freeServices": [
+          {
+            "service": "material_punto_venta",
+            "description": "Kit de material POP y catálogos para punto de venta",
+            "estimatedValue": 8000,
+            "conditions": null
+          }
+        ],
+        "messageTemplate": "Descuento adicional 2% y material POP por pedido diversificado (3+ categorías)."
+      },
+      "limits": {
+        "maxDiscountPercent": 2,
+        "maxDiscountAmount": 30000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Bundle multi-categoría: {percent}% adicional + material POP para {segment} con {categoriesCount} categorías distintas",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_SIEMBRA_001",
+      "name": "Temporada Siembra - Sembradoras",
+      "description": "Descuento estacional en equipos de siembra durante temporada alta",
+      "active": true,
+      "priority": 85,
+      "stackable": true,
+      "stackGroup": "TEMPORADA",
+      "conditions": {
+        "seasons": ["siembra"],
+        "minSubtotal": 80000,
+        "categoriesInclude": ["sembradoras", "fertilizadoras", "preparacion_suelo"]
+      },
+      "benefits": {
+        "percentOff": 4,
+        "messageTemplate": "¡Temporada de siembra! 4% de descuento en equipos de preparación y siembra."
+      },
+      "limits": {
+        "maxDiscountPercent": 4,
+        "maxDiscountAmount": 60000
+      },
+      "validity": {
+        "startDate": "2025-03-01",
+        "endDate": "2025-05-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento temporada {season}: {percent}% en categorías de siembra. Subtotal en categorías elegibles: ${subtotal}",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_SIEMBRA_002",
+      "name": "Bundle Siembra Completo",
+      "description": "Beneficio por comprar combo completo de siembra (preparación + sembradora + fertilizadora)",
+      "active": true,
+      "priority": 82,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "seasons": ["siembra"],
+        "minSubtotal": 200000,
+        "categoriesRequireAll": ["sembradoras", "fertilizadoras"],
+        "minCategoriesCount": 2
+      },
+      "benefits": {
+        "percentOff": 3,
+        "freeServices": [
+          {
+            "service": "calibracion_siembra",
+            "description": "Calibración de sembradora y fertilizadora en campo (incluye técnico)",
+            "estimatedValue": 12000,
+            "conditions": "Programar dentro de los 15 días de entrega"
+          }
+        ],
+        "messageTemplate": "¡Combo siembra! 3% adicional + calibración profesional en campo incluida."
+      },
+      "limits": {
+        "maxDiscountPercent": 3,
+        "maxDiscountAmount": 40000
+      },
+      "validity": {
+        "startDate": "2025-02-15",
+        "endDate": "2025-05-15"
+      },
+      "audit": {
+        "reasonTemplate": "Bundle siembra completo: {percent}% + calibración por comprar sembradora Y fertilizadora en temporada {season}",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_COSECHA_001",
+      "name": "Temporada Cosecha - Equipos",
+      "description": "Descuento en equipos de cosecha y almacenamiento durante temporada",
+      "active": true,
+      "priority": 85,
+      "stackable": true,
+      "stackGroup": "TEMPORADA",
+      "conditions": {
+        "seasons": ["cosecha"],
+        "minSubtotal": 100000,
+        "categoriesInclude": ["cosechadoras", "remolques", "almacenamiento"]
+      },
+      "benefits": {
+        "percentOff": 5,
+        "messageTemplate": "¡Temporada de cosecha! 5% de descuento en equipos de recolección y almacenamiento."
+      },
+      "limits": {
+        "maxDiscountPercent": 5,
+        "maxDiscountAmount": 80000
+      },
+      "validity": {
+        "startDate": "2025-08-01",
+        "endDate": "2025-11-30"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento temporada {season}: {percent}% en categorías de cosecha y almacenamiento",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_PAGO_CASH_001",
+      "name": "Descuento Pago Contado",
+      "description": "Incentivo para pago inmediato - mejora flujo de caja",
+      "active": true,
+      "priority": 60,
+      "stackable": true,
+      "stackGroup": "PAGO",
+      "conditions": {
+        "paymentMethods": ["cash", "transfer"],
+        "minSubtotal": 50000,
+        "segmentsExclude": ["GOBIERNO"]
+      },
+      "benefits": {
+        "percentOff": 2,
+        "messageTemplate": "2% de descuento adicional por pago de contado o transferencia."
+      },
+      "limits": {
+        "maxDiscountPercent": 2,
+        "maxDiscountAmount": 20000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento {percent}% por método de pago: {paymentMethod}. Excluye segmento GOBIERNO.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_BUNDLE_REPUESTOS_001",
+      "name": "Bundle Maquinaria + Repuestos",
+      "description": "Descuento al comprar maquinaria junto con kit de repuestos inicial",
+      "active": true,
+      "priority": 75,
+      "stackable": true,
+      "stackGroup": null,
+      "conditions": {
+        "minSubtotal": 120000,
+        "categoriesRequireAll": ["repuestos"],
+        "categoriesInclude": ["sembradoras", "cosechadoras", "tractores", "implementos_arrastre"],
+        "minCategoriesCount": 2
+      },
+      "benefits": {
+        "percentOff": 5,
+        "percentOffCategories": ["repuestos"],
+        "messageTemplate": "5% de descuento en repuestos por comprarlos junto con maquinaria."
+      },
+      "limits": {
+        "maxDiscountPercent": 5,
+        "maxDiscountAmount": 15000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Bundle maquinaria+repuestos: {percent}% en repuestos. Cliente compró en {categoriesCount} categorías incluyendo maquinaria y repuestos.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_POSTCOSECHA_001",
+      "name": "Postcosecha - Almacenamiento",
+      "description": "Promoción de equipos de almacenamiento y conservación en temporada postcosecha",
+      "active": true,
+      "priority": 83,
+      "stackable": true,
+      "stackGroup": "TEMPORADA",
+      "conditions": {
+        "seasons": ["postcosecha"],
+        "minSubtotal": 60000,
+        "categoriesInclude": ["almacenamiento", "silos", "secadoras"]
+      },
+      "benefits": {
+        "percentOff": 6,
+        "freeServices": [
+          {
+            "service": "asesoria_almacenamiento",
+            "description": "Asesoría técnica para dimensionamiento de almacenamiento (sin costo)",
+            "estimatedValue": 8000,
+            "conditions": null
+          }
+        ],
+        "messageTemplate": "6% en equipos de almacenamiento + asesoría técnica gratuita para dimensionamiento."
+      },
+      "limits": {
+        "maxDiscountPercent": 6,
+        "maxDiscountAmount": 50000
+      },
+      "validity": {
+        "startDate": "2025-11-01",
+        "endDate": "2026-02-28"
+      },
+      "audit": {
+        "reasonTemplate": "Temporada {season}: {percent}% en almacenamiento/silos + asesoría técnica incluida",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    },
+    {
+      "id": "PROMO_CANAL_WHATSAPP_001",
+      "name": "Cotización por WhatsApp",
+      "description": "Pequeño incentivo para cotizaciones iniciadas por WhatsApp - promueve canal de menor costo",
+      "active": true,
+      "priority": 50,
+      "stackable": true,
+      "stackGroup": "CANAL",
+      "conditions": {
+        "channels": ["whatsapp"],
+        "minSubtotal": 30000,
+        "segmentsExclude": ["GOBIERNO", "DISTRIBUIDOR"]
+      },
+      "benefits": {
+        "amountOff": 2000,
+        "messageTemplate": "Descuento especial de $2,000 por cotizar vía WhatsApp."
+      },
+      "limits": {
+        "maxDiscountAmount": 2000
+      },
+      "validity": {
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      },
+      "audit": {
+        "reasonTemplate": "Descuento fijo ${amount} por canal {channel}. Excluye GOBIERNO y DISTRIBUIDOR.",
+        "createdBy": "admin",
+        "createdAt": "2025-01-01T00:00:00Z",
+        "version": 1
+      }
+    }
+  ]
+}

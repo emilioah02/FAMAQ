@@ -1,0 +1,37 @@
+{
+  "nombre_comercial": "FAMAQ Agrícola",
+  "razon_social": "FAMAQ Soluciones Agrícolas SpA",
+  "rut": "76.XXX.XXX-X",
+  "giro": "Venta de maquinaria y equipos agrícolas",
+  "direccion": {
+    "calle": "Av. Principal 123",
+    "comuna": "Santiago",
+    "ciudad": "Santiago",
+    "region": "Región Metropolitana",
+    "codigo_postal": "8320000",
+    "pais": "Chile"
+  },
+  "contacto": {
+    "telefono_principal": "+56 2 2345 6789",
+    "telefono_ventas": "+56 9 8765 4321",
+    "email_general": "contacto@famaq.cl",
+    "email_ventas": "ventas@famaq.cl",
+    "email_soporte": "soporte@famaq.cl",
+    "sitio_web": "www.famaq.cl"
+  },
+  "redes_sociales": {
+    "facebook": "https://facebook.com/famaqagricola",
+    "instagram": "@famaq_agricola",
+    "linkedin": "https://linkedin.com/company/famaq"
+  },
+  "horario_atencion": {
+    "lunes_viernes": "08:00 - 18:00",
+    "sabado": "09:00 - 13:00",
+    "domingo": "Cerrado"
+  },
+  "representante_legal": {
+    "nombre": "Juan Pérez González",
+    "cargo": "Gerente General",
+    "email": "jperez@famaq.cl"
+  }
+}

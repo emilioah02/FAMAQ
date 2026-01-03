@@ -1,0 +1,76 @@
+# ============================================
+# DOCKER COMPOSE - Sistema de Cotizaciones
+# ============================================
+#
+# USO:
+#   Iniciar:  docker-compose up -d
+#   Detener:  docker-compose down
+#   Ver logs: docker-compose logs -f
+#
+# ============================================
+
+version: '3.8'
+
+services:
+  # Motor de automatizaciones n8n
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: cotizaciones_n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_BASIC_AUTH_USER=admin
+      - N8N_BASIC_AUTH_PASSWORD=admin123
+      - N8N_HOST=localhost
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - GENERIC_TIMEZONE=America/Santiago
+      - TZ=America/Santiago
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./n8n/flujos:/home/node/flujos
+    networks:
+      - cotizaciones_network
+
+  # Base de datos SQLite (opcional - para modo avanzado)
+  # Descomente si necesita base de datos compartida
+  # sqlite-web:
+  #   image: coleifer/sqlite-web
+  #   container_name: cotizaciones_db_viewer
+  #   ports:
+  #     - "8080:8080"
+  #   volumes:
+  #     - ../data:/data
+  #   command: sqlite_web -H 0.0.0.0 /data/cotizaciones.db
+  #   networks:
+  #     - cotizaciones_network
+
+volumes:
+  n8n_data:
+    driver: local
+
+networks:
+  cotizaciones_network:
+    driver: bridge
+
+# ============================================
+# NOTAS DE CONFIGURACIÓN
+# ============================================
+#
+# 1. Cambie las credenciales de n8n antes de usar en producción:
+#    - N8N_BASIC_AUTH_USER
+#    - N8N_BASIC_AUTH_PASSWORD
+#
+# 2. Si necesita cambiar los puertos:
+#    - Modifique el valor antes de ":" (ej: "5679:5678")
+#
+# 3. Para backup de n8n:
+#    - Copie la carpeta donde Docker guarda n8n_data
+#    - O exporte los flujos desde la interfaz de n8n
+#
+# 4. Zona horaria:
+#    - Cambie America/Santiago a su zona horaria
+#
+# ============================================

@@ -1,0 +1,8 @@
+# Carpeta de logs del sistema
+#
+# Los archivos de registro se crean automáticamente:
+# - app.log         : Actividad de la aplicación
+# - n8n.log         : Actividad de automatizaciones
+# - error.log       : Errores del sistema
+#
+# Revise estos archivos para diagnosticar problemas.

@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "modo_operacion": "local",
+
+  "moneda": {
+    "codigo": "CLP",
+    "nombre": "Peso Chileno",
+    "simbolo": "$",
+    "posicion": "antes",
+    "decimales": 0,
+    "separador_miles": ".",
+    "separador_decimal": ","
+  },
+
+  "impuestos": {
+    "principal": {
+      "nombre": "IVA",
+      "nombre_completo": "Impuesto al Valor Agregado",
+      "tasa": 19,
+      "incluido_en_precios": false,
+      "mostrar_desglose": true
+    },
+    "adicionales": []
+  },
+
+  "cotizaciones": {
+    "prefijo": "COT",
+    "proximo_numero": 1,
+    "formato_numero": "COT-{YYYY}-{NNNNN}",
+    "validez_dias": 15,
+    "minimo_items": 1,
+    "maximo_items": 100,
+    "permitir_precio_cero": false,
+    "requiere_cliente": true,
+    "estados": [
+      "borrador",
+      "enviada",
+      "aceptada",
+      "rechazada",
+      "vencida"
+    ]
+  },
+
+  "regional": {
+    "idioma": "es",
+    "formato_fecha": "DD/MM/YYYY",
+    "formato_hora": "HH:mm",
+    "zona_horaria": "America/Santiago",
+    "primer_dia_semana": "lunes"
+  },
+
+  "interfaz": {
+    "tema": "claro",
+    "mostrar_stock": true,
+    "mostrar_codigos": true,
+    "resultados_por_pagina": 20,
+    "confirmar_eliminacion": true,
+    "guardar_automatico": true
+  },
+
+  "notificaciones": {
+    "cotizacion_vencida": true,
+    "stock_bajo": true,
+    "promocion_por_vencer": true,
+    "dias_aviso_vencimiento": 3
+  },
+
+  "sincronizacion": {
+    "habilitada": false,
+    "tipo": "ninguno",
+    "intervalo_minutos": 30
+  },
+
+  "ia_local": {
+    "habilitada": false,
+    "modelo": "gpt4all",
+    "sugerencias_productos": true,
+    "optimizacion_descuentos": true,
+    "generacion_textos": false
+  }
+}

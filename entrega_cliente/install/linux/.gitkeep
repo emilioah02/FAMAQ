@@ -1,0 +1,10 @@
+# Scripts de instalación para Linux
+#
+# Archivos necesarios:
+# - preparar_sistema.sh
+# - instalar_n8n.sh
+# - instalar_docker.sh
+# - iniciar_sistema.sh
+# - backup_diario.sh
+#
+# Ejecutar con: chmod +x script.sh && ./script.sh

@@ -1,0 +1,65 @@
+{
+  "_comentario": "Configuración de conexiones externas. Por defecto todo es local.",
+
+  "base_datos": {
+    "tipo": "local",
+    "archivo": "../data/cotizaciones.db",
+    "firebase": {
+      "habilitado": false,
+      "proyecto_id": "",
+      "api_key": "",
+      "comentario": "Complete estos campos solo si desea usar Firebase"
+    }
+  },
+
+  "correo": {
+    "habilitado": false,
+    "tipo": "smtp",
+    "smtp": {
+      "host": "",
+      "puerto": 587,
+      "seguro": true,
+      "usuario": "",
+      "contraseña": "",
+      "comentario": "Configure con sus datos de correo (Gmail, Outlook, etc.)"
+    },
+    "ejemplo_gmail": {
+      "host": "smtp.gmail.com",
+      "puerto": 587,
+      "seguro": true,
+      "usuario": "su_correo@gmail.com",
+      "contraseña": "contraseña_de_aplicacion"
+    }
+  },
+
+  "almacenamiento_nube": {
+    "habilitado": false,
+    "tipo": "ninguno",
+    "opciones_disponibles": ["google_drive", "dropbox", "onedrive", "s3"],
+    "configuracion": {
+      "comentario": "Configure solo si desea backup automático en la nube"
+    }
+  },
+
+  "notion": {
+    "habilitado": false,
+    "api_key": "",
+    "database_id": "",
+    "comentario": "No recomendado. Use archivos JSON locales en su lugar."
+  },
+
+  "ia": {
+    "tipo": "local",
+    "local": {
+      "habilitado": false,
+      "ruta_modelo": "../gpt4all/models/",
+      "modelo": "ggml-gpt4all-j-v1.3-groovy.bin"
+    },
+    "externa": {
+      "habilitado": false,
+      "proveedor": "",
+      "api_key": "",
+      "comentario": "No recomendado. Genera costos mensuales."
+    }
+  }
+}

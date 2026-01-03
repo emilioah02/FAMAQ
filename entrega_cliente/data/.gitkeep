@@ -1,0 +1,7 @@
+# Carpeta de datos
+#
+# Aquí se almacena la base de datos SQLite:
+# - cotizaciones.db
+#
+# Esta carpeta se crea automáticamente al iniciar la aplicación.
+# IMPORTANTE: Incluir en backups.

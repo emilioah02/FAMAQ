@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "243820129814",
+    "project_id": "famaqr",
+    "storage_bucket": "famaqr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243820129814:android:6eb3ec6e3918131049cf37",
+        "android_client_info": {
+          "package_name": "com.example.famaq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243820129814-jj19eahaefnpeojjpvhhuqgf3qk7imt9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgWaA7ojoXDRRIZMzOc0iwvtmw7OmLZsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243820129814-jj19eahaefnpeojjpvhhuqgf3qk7imt9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

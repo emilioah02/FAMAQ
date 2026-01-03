@@ -1,0 +1,77 @@
+{
+  "_comentario": "Reglas de validación y comportamiento del sistema",
+  "fecha_actualizacion": "2024-01-15",
+
+  "cotizacion": {
+    "minimo_items": 1,
+    "maximo_items": 100,
+    "monto_minimo": 0,
+    "monto_maximo": null,
+    "requiere_cliente": true,
+    "permitir_precio_cero": false,
+    "permitir_precio_negativo": false,
+    "permitir_cantidad_fraccion": false,
+    "validez_dias_default": 15,
+    "validez_dias_minimo": 1,
+    "validez_dias_maximo": 90,
+    "requiere_vendedor": true,
+    "permitir_modificar_enviada": false,
+    "auto_vencer_cotizaciones": true
+  },
+
+  "cliente": {
+    "campos_obligatorios": ["nombre", "rut", "telefono"],
+    "validar_formato_rut": true,
+    "validar_formato_email": true,
+    "validar_formato_telefono": false,
+    "permitir_duplicados_rut": false,
+    "permitir_duplicados_nombre": true,
+    "requiere_tipo_cliente": true,
+    "tipo_cliente_default": "agricultor"
+  },
+
+  "producto": {
+    "codigo_obligatorio": true,
+    "codigo_unico": true,
+    "precio_obligatorio": true,
+    "permitir_precio_cero": false,
+    "stock_minimo_alerta": 5,
+    "mostrar_productos_sin_stock": true,
+    "permitir_venta_sin_stock": true
+  },
+
+  "descuentos": {
+    "maximo_porcentaje_total": 50,
+    "maximo_porcentaje_linea": 30,
+    "requiere_autorizacion_desde_porcentaje": 20,
+    "autorizadores": ["admin", "gerente"],
+    "permitir_descuento_manual": true,
+    "motivo_obligatorio_desde_porcentaje": 15
+  },
+
+  "promociones": {
+    "maximo_promociones_simultaneas": 1,
+    "priorizar_mejor_para_cliente": true,
+    "mostrar_ahorro_en_documento": true,
+    "permitir_combinar_volumen": false,
+    "permitir_combinar_tipo_cliente": false
+  },
+
+  "documentos": {
+    "numeracion_automatica": true,
+    "reiniciar_numeracion_anual": true,
+    "incluir_terminos_condiciones": true,
+    "incluir_logo": true,
+    "incluir_datos_empresa": true,
+    "incluir_datos_vendedor": true,
+    "formato_default": "pdf"
+  },
+
+  "notificaciones": {
+    "cotizacion_por_vencer_dias": 3,
+    "stock_bajo_umbral": 5,
+    "promocion_por_vencer_dias": 7,
+    "enviar_por_email": false,
+    "mostrar_en_app": true
+  }
+}

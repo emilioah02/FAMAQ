@@ -1,0 +1,68 @@
+{
+  "_comentario": "Descuentos basados en el tipo de cliente",
+  "fecha_actualizacion": "2024-01-15",
+  "activo": true,
+
+  "tipos_cliente": {
+    "agricultor": {
+      "nombre": "Agricultor",
+      "descripcion": "Productor agrícola directo",
+      "descuento_base": 0,
+      "credito_dias": 30,
+      "requiere_aprobacion_descuento_extra": false
+    },
+    "distribuidor": {
+      "nombre": "Distribuidor",
+      "descripcion": "Reventa a terceros",
+      "descuento_base": 10,
+      "credito_dias": 45,
+      "requiere_aprobacion_descuento_extra": true
+    },
+    "cooperativa": {
+      "nombre": "Cooperativa",
+      "descripcion": "Asociación de agricultores",
+      "descuento_base": 15,
+      "credito_dias": 60,
+      "requiere_aprobacion_descuento_extra": true
+    },
+    "empresa": {
+      "nombre": "Empresa Agrícola",
+      "descripcion": "Empresa agroindustrial",
+      "descuento_base": 8,
+      "credito_dias": 45,
+      "requiere_aprobacion_descuento_extra": false
+    },
+    "particular": {
+      "nombre": "Particular",
+      "descripcion": "Persona natural sin actividad comercial",
+      "descuento_base": 0,
+      "credito_dias": 0,
+      "requiere_aprobacion_descuento_extra": false
+    },
+    "otro": {
+      "nombre": "Otro",
+      "descripcion": "Otros tipos de cliente",
+      "descuento_base": 0,
+      "credito_dias": 0,
+      "requiere_aprobacion_descuento_extra": true
+    }
+  },
+
+  "clientes_especiales": [
+    {
+      "rut": "76.XXX.XXX-X",
+      "nombre": "Cliente VIP Ejemplo",
+      "descuento_especial": 20,
+      "motivo": "Cliente histórico",
+      "vigencia_hasta": "2024-12-31"
+    }
+  ],
+
+  "configuracion": {
+    "descuento_maximo_permitido": 25,
+    "descuento_requiere_autorizacion_desde": 20,
+    "autorizado_por": ["admin", "gerente"],
+    "acumulable_con_volumen": true,
+    "acumulable_con_promociones": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_comentario": "Configuración de puertos de red. Modifique solo si hay conflictos con otros programas.",
+
+  "aplicacion": {
+    "puerto": 3000,
+    "descripcion": "Puerto donde corre la aplicación web"
+  },
+
+  "n8n": {
+    "puerto": 5678,
+    "descripcion": "Puerto del motor de automatizaciones n8n"
+  },
+
+  "ia_local": {
+    "puerto": 4891,
+    "descripcion": "Puerto del servicio de IA local (GPT4All)"
+  },
+
+  "base_datos": {
+    "puerto": null,
+    "descripcion": "SQLite no usa puerto, es archivo local"
+  }
+}

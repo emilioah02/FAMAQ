@@ -1,0 +1,168 @@
+{
+  "_comentario": "Lista de precios base. Modifique según su catálogo.",
+  "fecha_actualizacion": "2024-01-15",
+  "moneda": "CLP",
+
+  "productos": [
+    {
+      "codigo": "TRAC-001",
+      "nombre": "Tractor Modelo A - 80HP",
+      "categoria": "maquinaria",
+      "subcategoria": "tractores",
+      "precio": 25000000,
+      "unidad": "unidad",
+      "descripcion": "Tractor de 80 caballos de fuerza, ideal para campos medianos",
+      "stock": 5,
+      "activo": true
+    },
+    {
+      "codigo": "TRAC-002",
+      "nombre": "Tractor Modelo B - 120HP",
+      "categoria": "maquinaria",
+      "subcategoria": "tractores",
+      "precio": 38000000,
+      "unidad": "unidad",
+      "descripcion": "Tractor de alta potencia para campos grandes",
+      "stock": 3,
+      "activo": true
+    },
+    {
+      "codigo": "IMPL-001",
+      "nombre": "Arado de Discos 3 Cuerpos",
+      "categoria": "implementos",
+      "subcategoria": "preparacion_suelo",
+      "precio": 2500000,
+      "unidad": "unidad",
+      "descripcion": "Arado de discos para preparación de suelo",
+      "stock": 8,
+      "activo": true
+    },
+    {
+      "codigo": "IMPL-002",
+      "nombre": "Rastra de Discos 20 Discos",
+      "categoria": "implementos",
+      "subcategoria": "preparacion_suelo",
+      "precio": 1800000,
+      "unidad": "unidad",
+      "descripcion": "Rastra para desterronar y nivelar",
+      "stock": 6,
+      "activo": true
+    },
+    {
+      "codigo": "IMPL-003",
+      "nombre": "Sembradora de Precisión 6 Líneas",
+      "categoria": "implementos",
+      "subcategoria": "siembra",
+      "precio": 8500000,
+      "unidad": "unidad",
+      "descripcion": "Sembradora de precisión para cultivos en línea",
+      "stock": 4,
+      "activo": true
+    },
+    {
+      "codigo": "FERT-001",
+      "nombre": "Fertilizante NPK 20-20-20",
+      "categoria": "insumos",
+      "subcategoria": "fertilizantes",
+      "precio": 45000,
+      "unidad": "saco 25kg",
+      "descripcion": "Fertilizante balanceado de uso general",
+      "stock": 200,
+      "activo": true
+    },
+    {
+      "codigo": "FERT-002",
+      "nombre": "Urea Granulada",
+      "categoria": "insumos",
+      "subcategoria": "fertilizantes",
+      "precio": 38000,
+      "unidad": "saco 25kg",
+      "descripcion": "Fuente de nitrógeno de alta concentración",
+      "stock": 150,
+      "activo": true
+    },
+    {
+      "codigo": "FERT-003",
+      "nombre": "Superfosfato Triple",
+      "categoria": "insumos",
+      "subcategoria": "fertilizantes",
+      "precio": 42000,
+      "unidad": "saco 25kg",
+      "descripcion": "Fuente de fósforo para desarrollo de raíces",
+      "stock": 120,
+      "activo": true
+    },
+    {
+      "codigo": "RIEGO-001",
+      "nombre": "Cinta de Riego por Goteo (1000m)",
+      "categoria": "riego",
+      "subcategoria": "goteo",
+      "precio": 85000,
+      "unidad": "rollo",
+      "descripcion": "Cinta de goteo con emisores cada 30cm",
+      "stock": 50,
+      "activo": true
+    },
+    {
+      "codigo": "RIEGO-002",
+      "nombre": "Bomba de Riego 2HP",
+      "categoria": "riego",
+      "subcategoria": "bombas",
+      "precio": 350000,
+      "unidad": "unidad",
+      "descripcion": "Bomba centrífuga para sistemas de riego",
+      "stock": 10,
+      "activo": true
+    },
+    {
+      "codigo": "HERR-001",
+      "nombre": "Motosierra Profesional 20\"",
+      "categoria": "herramientas",
+      "subcategoria": "corte",
+      "precio": 450000,
+      "unidad": "unidad",
+      "descripcion": "Motosierra de uso profesional con espada de 20 pulgadas",
+      "stock": 8,
+      "activo": true
+    },
+    {
+      "codigo": "HERR-002",
+      "nombre": "Desbrozadora a Gasolina",
+      "categoria": "herramientas",
+      "subcategoria": "corte",
+      "precio": 280000,
+      "unidad": "unidad",
+      "descripcion": "Desbrozadora de alta potencia para limpieza de terrenos",
+      "stock": 12,
+      "activo": true
+    }
+  ],
+
+  "categorias": [
+    {
+      "codigo": "maquinaria",
+      "nombre": "Maquinaria Agrícola",
+      "orden": 1
+    },
+    {
+      "codigo": "implementos",
+      "nombre": "Implementos",
+      "orden": 2
+    },
+    {
+      "codigo": "insumos",
+      "nombre": "Insumos y Fertilizantes",
+      "orden": 3
+    },
+    {
+      "codigo": "riego",
+      "nombre": "Sistemas de Riego",
+      "orden": 4
+    },
+    {
+      "codigo": "herramientas",
+      "nombre": "Herramientas",
+      "orden": 5
+    }
+  ]
+}

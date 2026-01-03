@@ -1,0 +1,7 @@
+# Scripts de instalación para Mac
+#
+# Archivos necesarios:
+# - preparar_sistema.command
+# - instalar_n8n.command
+# - iniciar_sistema.command
+# - backup_diario.command
